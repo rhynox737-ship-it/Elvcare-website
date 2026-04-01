@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elvcare Technologies</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0b1c2c;
+    color: #eaf2f8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.3);
+}
+
+header img {
+    height: 50px;
+}
+
+nav a {
+    color: #eaf2f8;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 100px 60px;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    max-width: 500px;
+    margin-top: 20px;
+    color: #a9c3d8;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #2ea3f2;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.section {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #13293d;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    width: 280px;
+}
+
+.investor {
+    background: linear-gradient(to right, #0f3057, #00587a);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #07121c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" alt="Elvcare Logo">
+    <nav>
+        <a href="#about">About</a>
+        <a href="#product">Product</a>
+        <a href="#investor">Investors</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Revolutionizing Patient Monitoring</h1>
+    <p>
+        Elvcare Technologies develops advanced sensor-based medical solutions 
+        to improve patient care, hygiene, and response time in healthcare facilities.
+    </p>
+    <button class="btn">Request Demo</button>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        We are a medical technology company focused on intelligent detection systems. 
+        Our mission is to support hospitals and caregivers with real-time monitoring 
+        tools that enhance patient safety and operational efficiency.
+    </p>
+</section>
+
+<section id="product" class="section">
+    <h2>Our Flagship Product</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Poo Detector</h3>
+            <p>
+                A smart sensor-based system designed to detect bowel activity instantly, 
+                enabling faster caregiver response and improving patient hygiene.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>How It Works</h3>
+            <p>
+                Uses advanced sensors to monitor patient conditions and send real-time 
+                alerts to caregivers when detection occurs.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Benefits</h3>
+            <p>
+                • Faster response time<br>
+                • Reduced infection risk<br>
+                • Improved patient dignity<br>
+                • Efficient nursing workflow
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="investor" class="section investor">
+    <h2>Investor Opportunity</h2>
+    <p>
+        Elvcare Technologies is entering the growing healthcare technology market 
+        with scalable, sensor-driven solutions. We are seeking strategic partners 
+        and investors to expand production, R&D, and global distribution.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Market Potential</h3>
+            <p>
+                Growing demand in hospitals, elderly care, and smart healthcare systems worldwide.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Scalability</h3>
+            <p>
+                Our sensor platform can expand into multiple healthcare monitoring applications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Contact Investors</h3>
+            <p>Email: investors@elvcare.com</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Phone: 011-37463140</p>
+    <p>Email: info@elvcare.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Elvcare Technologies</p>
+</footer>
+
+</body>
+</html>
